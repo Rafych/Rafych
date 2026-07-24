@@ -1,16 +1,40 @@
-## Hi there 👋
+# Данил Рафаилович Иванов
+Danil Rafailovich Ivanov
 
-<!--
-**Rafych/Rafych** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**@Rafych**
 
-Here are some ideas to get you started:
+I am a developer who enjoys programming and experimenting with various software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main areas of interest:
+
+- Network technologies
+- Anonymization and privacy technologies
+- Cybersecurity
+- AI and machine learning
+- New technologies and anything interesting in general
+
+I enjoy trying out anything that catches my interest, regardless of the field.
+
+> "If there are two things you want to do but only have enough time for one — do both."
+
+## 🚀 About Me
+
+- ⚡ Focused on efficiency-driven development
+- 🤝 Looking for people to collaborate and build projects with
+- 🔥 Driven by curiosity and passion
+- 🧱 Designing stable code that works reliably and independently in any environment
+
+## 📫 Contact
+
+🐙 **GitHub**  
+[@Rafych](https://github.com/Rafych)
+
+✉️ **Email**  
+[danilrafailovicivanov@proton.me](mailto:danilrafailovicivanov@proton.me)
+
+💬 **Discord**  
+[@Rafych_dev](https://discord.gg/VBVY2tU8Ky)
+
+---
+
+Made with ♥ and way too much caffeine
