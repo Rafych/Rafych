@@ -26,8 +26,8 @@ I enjoy trying out anything that catches my interest, regardless of the field.
 
 ## 📫 Contact
 
-🐙 **GitHub**  
-[@Rafych](https://github.com/Rafych)
+🐙 **Website**  
+[@Rafych](https://rafych.github.io)
 
 ✉️ **Email**  
 [danilrafailovicivanov@proton.me](mailto:danilrafailovicivanov@proton.me)
